@@ -1,15 +1,5 @@
 [
   {
-    "id": "AN-022",
-    "name": "Set Virgen del Valle",
-    "price": 22,
-    "category": "pulseras",
-    "stock": 10,
-    "featured": false,
-    "description": "",
-    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1775238622/stores/aguamarina/AN-022.jpg"
-  },
-  {
     "id": "AR-007",
     "name": "Set Amuleto Rosa",
     "price": 6,
@@ -158,16 +148,6 @@
     "featured": false,
     "description": "c/u",
     "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1775238645/stores/aguamarina/MS-029.jpg"
-  },
-  {
-    "id": "NE-019",
-    "name": "Protección de San Benito (1)",
-    "price": 5,
-    "category": "pulseras",
-    "stock": 10,
-    "featured": false,
-    "description": "c/u",
-    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1775238648/stores/aguamarina/NE-019.jpg"
   },
   {
     "id": "OP-009",
@@ -1050,26 +1030,6 @@
     "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1789409192/fumva78wjpzdjm2yp9xz.jpg"
   },
   {
-    "id": "NEW-1789409590773",
-    "name": "Set Mocca",
-    "price": 20,
-    "category": "pulseras",
-    "stock": 0,
-    "featured": false,
-    "description": "",
-    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1789409561/fyv6nwoetvzbdxa2nbew.jpg"
-  },
-  {
-    "id": "NEW-1789409743233",
-    "name": "Set Polar",
-    "price": 14,
-    "category": "pulseras",
-    "stock": 0,
-    "featured": false,
-    "description": "",
-    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1789409725/klnvezs4f3qkpwxfnwng.jpg"
-  },
-  {
     "id": "NEW-1792195462001",
     "name": "Pulseras Tres Deseos",
     "price": 6,
@@ -1078,5 +1038,95 @@
     "featured": false,
     "description": "",
     "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1792195460/ibwuphefvjfftx2qtrus.jpg"
+  },
+  {
+    "id": "NEW-1797182145859",
+    "name": "Set Red Heart",
+    "price": 18,
+    "category": "pulseras",
+    "stock": 0,
+    "featured": false,
+    "description": "",
+    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1797182127/dl0n7bhlwn5jyo3ozf3r.jpg"
+  },
+  {
+    "id": "NEW-1797182234817",
+    "name": "Set Beige Heart",
+    "price": 18,
+    "category": "pulseras",
+    "stock": 0,
+    "featured": false,
+    "description": "",
+    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1797182216/ihchytg9azzymmtswmkq.jpg"
+  },
+  {
+    "id": "NEW-1797182270429",
+    "name": "Set Aguamarina Star",
+    "price": 18,
+    "category": "pulseras",
+    "stock": 0,
+    "featured": false,
+    "description": "",
+    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1797182260/hn1hcxx3acg6ba4myb4y.jpg"
+  },
+  {
+    "id": "NEW-1797182271179",
+    "name": "Set Aguamarina Star",
+    "price": 18,
+    "category": "pulseras",
+    "stock": 0,
+    "featured": false,
+    "description": "",
+    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1797182260/hn1hcxx3acg6ba4myb4y.jpg"
+  },
+  {
+    "id": "NEW-1797182330544",
+    "name": "Set Miyuki",
+    "price": 18,
+    "category": "pulseras",
+    "stock": 0,
+    "featured": false,
+    "description": "",
+    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1797182320/fnelogqhfxkdsg9lp9vb.jpg"
+  },
+  {
+    "id": "NEW-1797182331146",
+    "name": "Set Miyuki",
+    "price": 18,
+    "category": "pulseras",
+    "stock": 0,
+    "featured": false,
+    "description": "",
+    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1797182320/fnelogqhfxkdsg9lp9vb.jpg"
+  },
+  {
+    "id": "NEW-1797182453668",
+    "name": "Set Playero Ágata",
+    "price": 18,
+    "category": "pulseras",
+    "stock": 0,
+    "featured": false,
+    "description": "",
+    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1797182429/wdfvwdwcyjoii8mltuex.jpg"
+  },
+  {
+    "id": "NEW-1797182568452",
+    "name": "Collar Mostacillas Bicolor",
+    "price": 7,
+    "category": "collares",
+    "stock": 0,
+    "featured": false,
+    "description": "",
+    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1797182538/x5kjeypz7qxgcpxtljoi.jpg"
+  },
+  {
+    "id": "NEW-1797182667421",
+    "name": "Collares Mostacillas Bicolor (6)",
+    "price": 30,
+    "category": "mayoristas",
+    "stock": 0,
+    "featured": false,
+    "description": "",
+    "image": "https://res.cloudinary.com/dh6kkq9w7/image/upload/v1797182632/tob0hzbybbwh4ixtgnx7.jpg"
   }
 ]
